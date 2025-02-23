@@ -1,4 +1,5 @@
 Embarking on a 100-day journey to master Generative AI is an exciting endeavor. Below is a structured roadmap designed to guide you from foundational concepts to advanced applications, incorporating a variety of high-quality resources from platforms like GitHub, Coursera, and YouTube.
+![100‐day journey to master Generative AI](https://www.canva.com/design/DAGf56kkp8Q/gmOdcYqkrve_pSpfTlKiKQ/edit?utm_content=DAGf56kkp8Q&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 **Days 1-10: Introduction to AI and Python**
 
